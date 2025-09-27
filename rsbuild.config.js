@@ -23,6 +23,12 @@ module.exports = defineConfig({
   server: {
     port: 3002,
   },
+  performance: {
+    // bundleAnalyze:{
+    //   analyzerMode: 'server',
+    //   openAnalyzer: false,
+    // }
+  },
   tools: {
     less: {
       lessOptions: {
@@ -69,7 +75,7 @@ module.exports = defineConfig({
             ]
           }
         ]
-      }
+      },
     },
   },
 });

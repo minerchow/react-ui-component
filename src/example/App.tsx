@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 // 统一导入方式 - 从dist/index.js导入所有带Baidu前缀的组件
-import { BaiduButton, BaiduCard, BaiduModal } from '../../dist/index.js';//在项目中放开这段
-//import { BaiduButton, BaiduCard, BaiduModal } from '../index.js'; //本地调试组件放开这段
+//import { BaiduButton, BaiduCard, BaiduModal } from '../../dist/index.js';//在项目中放开这段
+import { BaiduButton, BaiduCard, BaiduModal } from '../index.js'; //本地调试组件放开这段
 import './App.less';
 
 const App: React.FC = () => {

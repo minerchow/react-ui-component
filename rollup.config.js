@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 
 const packageJson = require('./package.json');
-
+const terser = require('@rollup/plugin-terser');
 // 获取所有组件入口
 function getComponentEntries() {
   const componentsDir = path.join(__dirname, 'src/components');
@@ -39,12 +39,12 @@ const mainConfig = {
     {
       file: packageJson.main,
       format: 'cjs',
-      sourcemap: true,
+      sourcemap: false,
     },
     {
       file: packageJson.module,
       format: 'esm',
-      sourcemap: true,
+      sourcemap: false,
     },
   ],
   plugins: [
@@ -63,6 +63,7 @@ const mainConfig = {
       modules: true,
       use: ['less'],
     }),
+    terser()
   ],
   external: ['react', 'react-dom', 'antd'],
 };
@@ -78,24 +79,24 @@ const componentConfigs = Object.keys(componentEntries).map(componentName => {
       {
         file: `dist/${componentName}/index.js`,
         format: 'cjs',
-        sourcemap: true,
+        sourcemap: false,
         exports: 'named',
       },
       {
         file: `dist/${componentName}/index.esm.js`,
         format: 'esm',
-        sourcemap: true,
+        sourcemap: false,
         exports: 'named',
       },
       {
         file: `dist/${componentName}/style/index.js`,
         format: 'cjs',
-        sourcemap: true,
+        sourcemap: false,
       },
       {
         file: `dist/${componentName}/style/index.esm.js`,
         format: 'esm',
-        sourcemap: true,
+        sourcemap: false,
       },
     ],
     plugins: [
