@@ -1,0 +1,128 @@
+@import 'antd/dist/reset.css';
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  
+  .app-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    
+    h1 {
+      margin: 0 0 10px 0;
+      font-size: 2.5rem;
+      font-weight: 600;
+    }
+    
+    p {
+      margin: 0;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+  }
+  
+  .app-main {
+    flex: 1;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    
+    .component-section {
+      margin-bottom: 60px;
+      
+      h2 {
+        color: #262626;
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #f0f0f0;
+        padding-bottom: 10px;
+      }
+      
+      .component-demo {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+        padding: 20px;
+        background: #fafafa;
+        border-radius: 8px;
+        
+        .custom-button {
+          margin: 4px;
+        }
+      }
+      
+      .card-demo {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        padding: 20px;
+        background: #fafafa;
+        border-radius: 8px;
+        
+        .custom-card {
+          margin: 0;
+        }
+      }
+    }
+  }
+  
+  .app-footer {
+    background: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+    color: #595959;
+    
+    p {
+      margin: 0;
+    }
+  }
+}
+
+// 响应式设计
+@media (max-width: 768px) {
+  .app {
+    .app-header {
+      h1 {
+        font-size: 2rem;
+      }
+      
+      p {
+        font-size: 1rem;
+      }
+    }
+    
+    .app-main {
+      padding: 20px 10px;
+      
+      .component-section {
+        .component-demo {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        
+        .card-demo {
+          grid-template-columns: 1fr;
+        }
+      }
+    }
+  }
+}
+
+// 自定义卡片样式
+.custom-card-primary {
+  border-color: #667eea !important;
+  
+  .ant-card-head {
+    border-bottom-color: #667eea !important;
+  }
+  
+  .ant-card-head-title {
+    color: #667eea !important;
+  }
+}

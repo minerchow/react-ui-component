@@ -1,0 +1,80 @@
+@import 'antd/dist/reset.css';
+
+.custom-button {
+  // 自定义按钮样式
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  
+  // 主按钮样式
+  &.ant-btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    
+    &:hover {
+      background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    }
+    
+    &:active {
+      transform: translateY(0);
+    }
+  }
+  
+  // 默认按钮样式
+  &.ant-btn-default {
+    border-color: #d9d9d9;
+    
+    &:hover {
+      border-color: #667eea;
+      color: #667eea;
+    }
+  }
+  
+  // 虚线按钮样式
+  &.ant-btn-dashed {
+    border-style: dashed;
+    
+    &:hover {
+      border-color: #667eea;
+      color: #667eea;
+    }
+  }
+  
+  // 文字按钮样式
+  &.ant-btn-text {
+    &:hover {
+      background-color: rgba(102, 126, 234, 0.1);
+      color: #667eea;
+    }
+  }
+  
+  // 链接按钮样式
+  &.ant-btn-link {
+    color: #667eea;
+    
+    &:hover {
+      color: #764ba2;
+    }
+  }
+  
+  // 禁用状态
+  &.ant-btn-disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  // 尺寸调整
+  &.ant-btn-lg {
+    height: 40px;
+    padding: 0 20px;
+    font-size: 16px;
+  }
+  
+  &.ant-btn-sm {
+    height: 28px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+}

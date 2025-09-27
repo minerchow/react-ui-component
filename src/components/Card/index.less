@@ -1,0 +1,63 @@
+@import 'antd/dist/reset.css';
+
+.custom-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  
+  // 标题样式
+  .ant-card-head {
+    border-bottom: 1px solid #f0f0f0;
+    
+    .ant-card-head-title {
+      font-weight: 600;
+      color: #262626;
+    }
+  }
+  
+  // 内容区域样式
+  .ant-card-body {
+    padding: 20px;
+  }
+  
+  // 悬停效果
+  &.ant-card-hoverable:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+  }
+  
+  // 小尺寸卡片
+  &.ant-card-small {
+    .ant-card-body {
+      padding: 16px;
+    }
+  }
+  
+  // 无边框卡片
+  &.ant-card-bordered {
+    border: 1px solid #f0f0f0;
+  }
+  
+  // 自定义边框颜色
+  &.custom-card-primary {
+    border-color: #667eea;
+    
+    .ant-card-head {
+      border-bottom-color: #667eea;
+    }
+  }
+  
+  // 渐变背景卡片
+  &.custom-card-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    
+    .ant-card-head {
+      border-bottom-color: rgba(255, 255, 255, 0.2);
+      
+      .ant-card-head-title {
+        color: white;
+      }
+    }
+  }
+}

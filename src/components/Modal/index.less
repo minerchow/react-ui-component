@@ -1,0 +1,110 @@
+@import 'antd/dist/reset.css';
+
+.custom-modal {
+  // 模态框头部样式
+  .ant-modal-header {
+    border-bottom: 1px solid #f0f0f0;
+    border-radius: 8px 8px 0 0;
+    
+    .ant-modal-title {
+      font-weight: 600;
+      color: #262626;
+      font-size: 16px;
+    }
+  }
+  
+  // 模态框内容区域样式
+  .ant-modal-body {
+    padding: 24px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #595959;
+  }
+  
+  // 模态框底部样式
+  .ant-modal-footer {
+    border-top: 1px solid #f0f0f0;
+    padding: 16px 24px;
+    border-radius: 0 0 8px 8px;
+    
+    .ant-btn {
+      border-radius: 6px;
+      font-weight: 500;
+      
+      // 确认按钮样式
+      &.ant-btn-primary {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border: none;
+        
+        &:hover {
+          background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        }
+      }
+      
+      // 取消按钮样式
+      &.ant-btn-default {
+        border-color: #d9d9d9;
+        
+        &:hover {
+          border-color: #667eea;
+          color: #667eea;
+        }
+      }
+    }
+  }
+  
+  // 模态框整体样式
+  .ant-modal-content {
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    
+    // 关闭按钮样式
+    .ant-modal-close {
+      top: 16px;
+      right: 16px;
+      
+      .ant-modal-close-x {
+        width: 24px;
+        height: 24px;
+        line-height: 24px;
+        
+        &:hover {
+          background-color: rgba(102, 126, 234, 0.1);
+          border-radius: 4px;
+        }
+      }
+    }
+  }
+  
+  // 遮罩层样式
+  .ant-modal-mask {
+    background-color: rgba(0, 0, 0, 0.45);
+  }
+  
+  // 自定义尺寸
+  &.custom-modal-sm {
+    .ant-modal-content {
+      width: 400px;
+    }
+  }
+  
+  &.custom-modal-lg {
+    .ant-modal-content {
+      width: 720px;
+    }
+  }
+  
+  &.custom-modal-xl {
+    .ant-modal-content {
+      width: 960px;
+    }
+  }
+  
+  // 无边框模态框
+  &.custom-modal-borderless {
+    .ant-modal-content {
+      border: none;
+      box-shadow: 0 12px 48px rgba(0, 0, 0, 0.2);
+    }
+  }
+}
